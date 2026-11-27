@@ -207,7 +207,7 @@ struct ContentView: View {
                 Button("C") {}
                 Button("D") {}
             } label: {
-                Label("Notes", systemImage: "note.text")
+                Label("Markers", systemImage: "flag")
                     .font(.system(size: 18))
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 10)
